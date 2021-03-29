@@ -14,12 +14,12 @@ This page displays a signup form.
 * `POST /signup`
 
 # `/` (user home)
-This page displays the user's restaurant list
+This page displays videos by category
 * `GET /`
-* `PUT /restaurants/:id` - to update comments or ratings want to visit (ask if this needs to be more specific) 
+* `PUT /videos/:id` - to update comments or ratings want to visit (ask if this needs to be more specific) 
 * `DELETE /comments/:id` - to delete 
 
-# `/restaurants`
+# `/`
 * `GET /restaurants`
 * `GET /restaurants/want-to-visit`
 * `GET /restaurants/:id`
