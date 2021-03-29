@@ -10,7 +10,6 @@ This page displays a signup form.
 
 # `/` (user home)
 This page displays videos by category
-* /`
 
 # `/categories`
 Shows a list of video categories
