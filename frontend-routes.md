@@ -41,18 +41,3 @@ This page will display the home page for the logged in user's profile - extended
 
 #/users/:userId
 This page will display the home page for a user profile - videos displayed on this page
-
-
-
-
-
-
-
-
-
-# `/`
-* `GET /restaurants`
-* `GET /restaurants/want-to-visit`
-* `GET /restaurants/:id`
-* `POST /restaurants/:id/comments`
-* `DELETE /comments/:id`
