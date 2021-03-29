@@ -9,7 +9,7 @@ MVP features
 - Users can't use certain features without logging in
 
 ## 3. Video CRUD
-- Users can upload mp3
+- Users can upload video
 - Users can view video page/watch videos
 - Users can edit their uploaded videos/descriptions
 - Users can delete their uploaded videos
@@ -22,8 +22,9 @@ MVP features
 ## 6. Search Bar
 - Users can search videos by name or artist
 
-## 7. Likes/dislike
+## 7. Likes/dislike/Follows
 - logged in users can like or dislike videos
+- users can follow other users
 
 ## 8. User Pages/channels
 - Users have channels with their uploaded videos
