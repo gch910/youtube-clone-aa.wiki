@@ -8,29 +8,25 @@ MVP features
 - Users can use a demo login to try the site
 - Users can't use certain features without logging in
 
-## 3. Song CRUD
+## 3. Video CRUD
 - Users can upload mp3
-- Users can view song page/listen to songs
-- Users can edit their uploaded songs/descriptions
-- Users can delete their uploaded songs
-
-## 4. Song progress bar
-- Users can play songs with continuous play 
-- Progress bar to navigate a song
+- Users can view video page/watch videos
+- Users can edit their uploaded videos/descriptions
+- Users can delete their uploaded videos
 
 ## 5. Comments
-- logged in users can comment on songs
+- logged in users can comment on videos
 - logged in users can edit their own comments
 - logged in users can delete their comments
 
 ## 6. Search Bar
-- Users can search songs by name or artist
+- Users can search videos by name or artist
 
-## 7. Likes
-- logged in users can like songs 
+## 7. Likes/dislike
+- logged in users can like or dislike videos
 
-## 8. User Pages
-- Users have pages with either their music or playlists
+## 8. User Pages/channels
+- Users have channels with their uploaded videos
 
 ## 7. BONUS
 - BONUS: profile pic
