@@ -21,14 +21,13 @@ Shows a list of users and the ability to navigate to their page
 # `/videos/:videoId`
 Goes to video page with that id
 
-
-# `/videos/:videoId/:userId`
+# `/videos/:videoId/edit`
 This page will display a specific video that a user has uploaded - options to edit or delete
 
 # `/videos/:upload`
 Page for logged in user to upload video
 
-# `/my-profile/:userId`
+# `/my-profile/`
 This page will display the home page for the logged in user's profile - extended options to upload etc.
 
 # `/users/:userId`
