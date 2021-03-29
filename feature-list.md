@@ -30,9 +30,4 @@ MVP features
 - Users have channels with their uploaded videos
 
 ## 7. BONUS
-- BONUS: profile pic
-- BONUS: follow
-- BONUS: playlists
-- BONUS: waveforms
-- BONUS: replying to comments
-- BONUS: live updates in search bar (suggestions)
+- tbd
