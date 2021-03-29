@@ -30,14 +30,14 @@ Shows a list of users and the ability to navigate to their page
 Goes to video page with that id
 
 
-#/videos/:videoId/:userId
+# `/videos/:videoId/:userId`
 This page will display a specific video that a user has uploaded - options to edit or delete
 
-#/videos/:upload
+# `/videos/:upload`
 Page for logged in user to upload video
 
-#/my-profile/:userId
+# `/my-profile/:userId`
 This page will display the home page for the logged in user's profile - extended options to upload etc.
 
-#/users/:userId
+# `/users/:userId`
 This page will display the home page for a user profile - videos displayed on this page
