@@ -6,7 +6,7 @@ This page displays a log in form
 # `/signup`
 This page displays a signup form.
 
-# `/` (user home)
+# `/` `user home`
 This page displays videos by category
 
 # `/categories`
