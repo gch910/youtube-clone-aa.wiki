@@ -17,13 +17,13 @@ This page displays a signup form.
 This page displays videos by category
 * /`
 
-#`/categories`
+# `/categories`
 Shows a list of video categories
 
-#`/videos/categories/:categoryId`
+# `/videos/categories/:categoryId`
 Shows a list of videos that match selected category
 
-#`/users`
+# `/users`
 Shows a list of users and the ability to navigate to their page
 
 # `/videos/:videoId`
