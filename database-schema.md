@@ -17,7 +17,6 @@
 | ----------- | ----------- |  ----------- |
 | id | integer | not null, primary key |
 | title | string | not null |
-| releaseDate | date | not null |
 | video_path | string | not null |
 | thumbnail_path | string | nullable, default |
 | user_id| integer | not null, foreign key (users.id) |
