@@ -21,7 +21,7 @@
 | video_path | string | not null |
 | thumbnail_path | string | nullable, default |
 | user_id| integer | not null, foreign key (users.id) |
-| category_id | integer | not null, foriegn key (genres.id) |
+| category_id | integer | not null, foriegn key (categories.id) |
 | createdAt | datetime 	| not null |
 | updatedAt | datetime 	| not null |
 * Video belongs to one User
@@ -77,7 +77,7 @@
 | id | integer | not null, primary key |
 | content | text | not null |
 | user_id | integer | not null, foreign key (users.id) |
-| video_id | integer | not null, foreign key (songs.id) |
+| video_id | integer | not null, foreign key (videos.id) |
 | createdAt | datetime 	| not null |
 | updatedAt | datetime 	| not null |
 * Comments belongs to a User
