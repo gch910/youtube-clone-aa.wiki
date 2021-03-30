@@ -34,17 +34,7 @@
 | id | integer | not null, primary key |
 | user_Id | integer | not null, foreign key (users.id) |
 | video_Id | integer | not null, foreign key (videos.id) |
-| createdAt | datetime 	| not null |
-| updatedAt | datetime 	| not null |
-* Likes belongs to a User
-* Likes belongs to a video
-
-## Dislikes
-| Column Name | Data Type | Details |
-| ----------- | ----------- |  ----------- |
-| id | integer | not null, primary key |
-| user_Id | integer | not null, foreign key (users.id) |
-| video_Id | integer | not null, foreign key (videos.id) |
+| liked    | boolean | not null    |
 | createdAt | datetime 	| not null |
 | updatedAt | datetime 	| not null |
 * Likes belongs to a User
@@ -59,7 +49,6 @@
 | createdAt | datetime 	| not null |
 | updatedAt | datetime 	| not null |
 * Follow belongs to a User
-
 
 ## Categories 
 | Column Name | Data Type | Details |
